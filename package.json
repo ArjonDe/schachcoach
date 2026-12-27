@@ -1,0 +1,8 @@
+{
+  "name": "schachcoach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Schach spielen und lernen mit Coach, Lektionen und Puzzles",
+  "scripts": { "start": "node tools/serve.js", "test": "node tests/run.js" },
+  "license": "MIT"
+}
